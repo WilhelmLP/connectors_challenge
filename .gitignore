@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+venv_spark/
+.env
+
+# Pytest
+.pytest_cache/
+
+# Spark / Hadoop
+metastore_db/
+spark-warehouse/
+*.jar
+*.log
+
+# Delta Lake
+_delta_log/
+
+# OS
+.DS_Store
+Thumbs.db
