@@ -142,5 +142,14 @@ Notes
 This project focuses on correctness, clarity, and real-world engineering trade-offs
 rather than forcing unsupported configurations in local environments.
 
+## Future Improvements
+
+- Containerized execution using Docker
+- CI/CD pipeline for automated testing
+- Incremental data ingestion using Delta MERGE
+- Cloud deployment (Azure / AWS)
+- Authentication and authorization for API endpoints
+
+
 Author
 Guillermo Linares - Data Engineer / Data Architect
